@@ -28,8 +28,8 @@ The team has four members and five roles, so one member owns two. Kauser Fatma i
 
 | Item | Link |
 |---|---|
-| Figma file | To be added |
-| FigJam board | To be added |
+| Figma file | https://www.figma.com/design/IbGEbXkFSZYH9a2z6seQC8/NestFinder |
+| FigJam board | https://www.figma.com/board/kwMvrYU6okRtSNZ8yzsEI0/NestFinder-Phase-1 |
 | Clickable prototype | To be added in Week 3 |
 | Findings report | To be added in Week 4 |
 | Walkthrough video | To be added in Week 4 |
