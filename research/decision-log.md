@@ -28,6 +28,12 @@ The client is not named because this repository is public.
 | A4 | 22 Dec | Early exit charge | The one month's rent is taken from the deposit. |
 | A5 | 22 Dec | Lock-in exceptions | There are none, including for job transfers. |
 | A6 | 23 Dec | Inspection form | It includes photos, damage remarks and the resident's confirmation. |
+| A7 | 27 Dec | Who counts as a resident | PG residents count as coliving residents, because they face similar rules on deposit, notice and sharing. |
+| A8 | 27 Dec | "Recent" resident | Someone who lives in a PG or coliving home now, or did in the last two years. |
+| A9 | 27 Dec | City | People who lived in cities other than Gurugram can take part. Their experience may differ from Gurugram residents. |
+| A10 | 27 Dec | Recruiting through contacts | Participants come from our friends and family through WhatsApp. They may be alike, or may want to please us, so findings describe this small group, not all residents. |
+| A11 | 27 Dec | Screener answers | We treat them as correct unless they conflict. We check conflicting answers before booking. |
+| A12 | 27 Dec | Number booked | Booking eight people is enough to complete six interviews. |
 
 ## How we handle the register
 
